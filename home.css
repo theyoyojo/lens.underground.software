@@ -1,0 +1,139 @@
+/* Lens front page (index.html). Static, no external fonts, no third-party code.
+   Palette and gradients in OKLCH; alpha colours for anything that overlays.
+   The sibling pages (sms, terms, privacy) keep their own style.css. */
+
+:root {
+  color-scheme: light dark;
+
+  --bg: oklch(98.5% 0.004 250);
+  --bg-deep: oklch(95.5% 0.012 260);
+  --text: oklch(22% 0.015 250);
+  --text-muted: oklch(50% 0.015 250);
+  --accent: oklch(50% 0.13 250);
+
+  /* The three lenses. hero.js keeps the same OKLCH values for the WebGL hero. */
+  --beam-financial: oklch(58% 0.16 255);
+  --beam-management: oklch(58% 0.19 330);
+  --beam-cash: oklch(64% 0.14 170);
+  --beam-white: oklch(72% 0.03 255);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: oklch(17% 0.012 260);
+    --bg-deep: oklch(14% 0.016 265);
+    --text: oklch(94% 0.008 250);
+    --text-muted: oklch(68% 0.012 250);
+    --accent: oklch(78% 0.11 250);
+
+    --beam-financial: oklch(74% 0.14 255);
+    --beam-management: oklch(74% 0.16 330);
+    --beam-cash: oklch(82% 0.13 170);
+    --beam-white: oklch(96% 0.01 255);
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  color: var(--text);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  -webkit-text-size-adjust: 100%;
+  background: var(--bg);
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  background:
+    radial-gradient(closest-side at 50% 46% in oklch, var(--bg-deep), transparent),
+    var(--bg);
+}
+
+main {
+  display: grid;
+  place-items: center;
+  align-content: center;
+  padding: 2rem 1rem 0;
+}
+
+/* WebGL canvas over a static SVG fallback; edges fade into the page. */
+.hero-art {
+  position: relative;
+  width: min(100%, 64rem, 150dvh);
+  aspect-ratio: 16 / 10;
+  margin: 0;
+  -webkit-mask-image: radial-gradient(closest-side, black 70%, transparent);
+  mask-image: radial-gradient(closest-side, black 70%, transparent);
+}
+.hero-art > svg,
+.hero-art > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.hero-art > canvas { opacity: 0; transition: opacity 700ms ease; }
+.hero-art.gl-ready > canvas { opacity: 1; }
+.hero-art.gl-ready > svg { opacity: 0; transition: opacity 700ms ease; }
+
+/* Fallback SVG colours come from the same OKLCH tokens. */
+.stop-white { stop-color: var(--beam-white); }
+.stop-fin { stop-color: var(--beam-financial); }
+.stop-man { stop-color: var(--beam-management); }
+.stop-cash { stop-color: var(--beam-cash); }
+.stop-glass-a { stop-color: oklch(100% 0 0 / 0.75); }
+.stop-glass-b { stop-color: oklch(88% 0.03 250 / 0.25); }
+.lens-rim { stroke: rgb(255 255 255 / 0.7); }
+.lens-glint { fill: rgb(255 255 255 / 0.35); }
+@media (prefers-color-scheme: dark) {
+  .stop-glass-a { stop-color: oklch(90% 0.02 250 / 0.35); }
+  .stop-glass-b { stop-color: oklch(40% 0.03 250 / 0.15); }
+  .lens-rim { stroke: rgb(255 255 255 / 0.35); }
+}
+
+h1 {
+  margin: -1.5rem 0 0;
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  text-indent: 0.32em; /* balance the trailing letter-spacing so it centres */
+  color: var(--text);
+}
+
+footer {
+  padding: 2rem 1.25rem calc(1.75rem + env(safe-area-inset-bottom));
+  text-align: center;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem 1.5rem;
+}
+footer a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+footer a:hover { color: var(--text); }
+footer a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+footer p { margin: 0.6rem 0 0; opacity: 0.75; }
+
+@media (max-width: 40rem) {
+  .hero-art { aspect-ratio: 1 / 1; }
+  h1 { margin-top: -0.5rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+}

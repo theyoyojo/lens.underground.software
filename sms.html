@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lens alerts: text messaging program (DRAFT)</title>
+<link rel="stylesheet" href="style.css">
+<!-- Planned public path: https://lens.underground.software/sms
+     Links to the sibling pages are relative (privacy.html, terms.html) so the
+     drafts work from disk; GitHub Pages also serves /privacy and /terms for
+     privacy.html and terms.html, so they need no change when hosted. -->
+</head>
+<body>
+
+<div class="draft-banner" role="note">
+  <strong>DRAFT — not yet reviewed by counsel</strong>
+  <p>This page is a draft for review. It is not published and does not describe a live service. Bracketed items marked “TO CONFIRM” are open.</p>
+</div>
+
+<nav class="pages" aria-label="Lens texting pages">
+  <a href="sms.html" aria-current="page">Text messaging program</a>
+  <a href="terms.html">SMS terms</a>
+  <a href="privacy.html">Privacy policy</a>
+</nav>
+
+<h1>Lens alerts</h1>
+<p class="subtitle">Text messages from Lens, a finance app operated by Underground Software LLC, a Massachusetts limited liability company.</p>
+<p class="meta">Sending number: +1 (XXX) XXX-XXXX <span class="todo">[TO CONFIRM: the verified toll-free number, identical to the one in the Twilio submission]</span></p>
+
+<h2>What Lens alerts is</h2>
+<p>Lens helps a person keep track of their own and their businesses’ money. <strong>Lens alerts</strong> is its text-message program. It sends account notifications, questions and reminders. Every text comes from the one number above and begins with “Lens alerts”.</p>
+<p>Lens alerts are not marketing. They do not advertise products or offers, and no promotional message is ever sent under this program.</p>
+
+<h2>Who receives texts, and why</h2>
+<p>Three kinds of people can receive Lens alerts. Texts to account holders are not offered yet; today only backup contacts and people in a shared expense receive texts. <strong>Each person agrees for themselves</strong>; nobody can agree on someone else’s behalf.</p>
+<table>
+  <thead>
+    <tr><th scope="col">Who</th><th scope="col">What they receive</th><th scope="col">How they agree</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><strong>The account holder</strong>: the person who uses Lens</td>
+      <td>Questions about a purchase (for example, which category it belongs in), notes on budgets, alerts when an account stops updating, and Lens’s answers to the account holder’s own replies.</td>
+      <td>Will turn on text alerts in Lens’s settings, then reply to a confirmation text. <em>Not offered yet; account holders get alerts in the app or by email until it is.</em></td>
+    </tr>
+    <tr>
+      <td><strong>Backup contacts</strong>: people an account holder trusts to check on them</td>
+      <td>An alert when one of the account holder’s accounts has had no new information for a while, or a scheduled check-up was missed. Also one test message a month.</td>
+      <td>Texts a join keyword, which the account holder shares with them, to the Lens alerts number. Lens never texts them first.</td>
+    </tr>
+    <tr>
+      <td><strong>People in a shared expense</strong>: friends or others who split a cost with an account holder</td>
+      <td>Reminders of their own share of a shared cost (for example, a dinner bill).</td>
+      <td>Texts a join keyword, which the account holder shares with them, to the Lens alerts number. Lens never texts them first.</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>How you agree</h2>
+
+<h3>If you use Lens</h3>
+<p>Lens account holders get their own alerts in the Lens app or by email. Texts to account holders are not offered yet; when they are, this page will describe how to turn them on before any are sent.</p>
+
+<h3>If someone asks you to be their backup contact, or to get reminders about a shared cost</h3>
+<ol>
+  <li>The Lens user shares a line with you themselves. The line always carries the full disclosures, so you know what you are agreeing to before you text, for example: “Text JOIN SAM-7K2Q to +1 (XXX) XXX-XXXX to get Lens alerts if Sam’s accounts stop updating: up to 1 alert a day plus a monthly test. Msg &amp; data rates may apply. Reply HELP for help, STOP to cancel. Terms and privacy: lens.underground.software”. Lens generates this line; the user cannot shorten it. The keyword ends in a code that Lens creates for that one request (for example SAM-7K2Q), so it identifies exactly one person, one program and one account holder, even if two account holders share a first name. A code is used once. A backup contact’s code expires after 14 days <span class="todo">[TO CONFIRM: expiry for shared-expense codes]</span>; a text with an unknown or expired code gets one reply saying the code is not valid and nothing else. Lens does not text you, and it never sends you a first text or an invitation.</li>
+  <li>If you want to join, you text that keyword to the Lens alerts number from your own phone. If you don’t, nothing happens and Lens never contacts you.</li>
+  <li>Lens replies with one confirmation text giving the program name, what you will receive and how often, that message and data rates may apply, and how to get help (HELP) or stop (STOP). Only then can alerts or reminders begin.</li>
+</ol>
+<p>Each agreement covers only the program and the person it was given for. Being a backup contact for one person doesn’t sign you up for anyone else’s alerts.</p>
+
+<h3>Consent is never required</h3>
+<p>Agreeing to receive texts is never a condition of any purchase, account or service. You can decline and still use Lens. You can decline to be a backup contact or to get texts about a shared cost, and that changes nothing else.</p>
+
+<h3>How consent is recorded</h3>
+<p>Lens logs each agreement and each opt-out: who agreed, the phone number, the date and time, and how they agreed (the join keyword they texted, or the confirmation they replied YES to). Every text Lens sends is logged with its content. <span class="todo">[TO CONFIRM: whether the log also keeps the exact wording shown at opt-in and the program, as industry guidance suggests, and for how long]</span></p>
+
+<h2>How often</h2>
+<ul>
+  <li><strong>Account holders (once offered):</strong> frequency varies with your account activity and your settings. It can be one text per purchase. Charges within ten minutes are combined into one text, and quiet hours apply. You can move messages to a daily digest or switch them off by type. <span class="todo">[TO CONFIRM: any overall daily or monthly cap; the docs set none]</span></li>
+  <li><strong>Backup contacts:</strong> at most one alert a day by default, plus one test message a month. The account holder may change the cap.</li>
+  <li><strong>People in a shared expense:</strong> only reminders about your own share, as the Lens user has set them. No reminders at night, none within a set number of days of the last one, and they stop when you have paid. <span class="todo">[TO CONFIRM: the default schedule; the docs assume a first request, then 7 days later, then every 7 days, at most 3]</span></li>
+</ul>
+
+<h2>Rates</h2>
+<p><strong>Msg &amp; data rates may apply.</strong> Lens does not charge you for texts. Your mobile carrier’s usual messaging and data rates apply.</p>
+
+<h2>Help and stopping texts</h2>
+<ul>
+  <li>Reply <strong>HELP</strong> to any Lens alert for help and contact details.</li>
+  <li>Reply <strong>STOP</strong> at any time to stop all texts from this number. You get one text confirming you’ve opted out, and then nothing more. The words END, CANCEL, UNSUBSCRIBE, QUIT, STOPALL, REVOKE and OPTOUT work too, in any capitalization.</li>
+  <li>A STOP is permanent. Lens will not text you again unless you choose to opt back in yourself, by replying <strong>START</strong> to this number. <span class="todo">[TO CONFIRM: START (or UNSTOP) is the opt-back-in keyword on toll-free numbers; a Lens user cannot re-add you]</span></li>
+  <li>A STOP on a backup contact’s or a shared-cost person’s number is shown to the Lens user as “opted out”, and Lens never texts that number for them again.</li>
+</ul>
+
+<h2>How backup contacts are alerted</h2>
+<p>Backup alerts are sent by text message by default. A backup contact may choose to receive them through the Pushover app instead, or both by text and through Pushover. Everything on this page about content and frequency applies to both. To choose Pushover, reply <strong>PUSHOVER</strong> to any Lens alerts text. Lens replies with a one-time link to a page where you paste your Pushover user key (Lens never asks for a password), and confirms once it is saved. Reply <strong>SMS</strong>, <strong>PUSHOVER</strong> or <strong>BOTH</strong> at any time to change, and STOP to end both. <span class="todo">[TO CONFIRM: the key-entry page and how long its link stays valid]</span></p>
+
+<h2>What backup-contact texts contain, and what they never contain</h2>
+<div class="card">
+  <p><strong>Contains only:</strong></p>
+  <ul>
+    <li>the account holder’s first name, so a contact who backs up several people knows whose account it is;</li>
+    <li>the nickname the account holder gave the account (for example, “Household checking”);</li>
+    <li>what is late: no new information from the account, or a missed check-up;</li>
+    <li>how long it has been late;</li>
+    <li>the likely cause, in a few words: “bank outage”, “no activity” or “needs sign-in”;</li>
+    <li>one requested action, which the account holder picks from a fixed list, for example “please call them”, “please check on them” or “no action needed”.</li>
+  </ul>
+  <p><strong>Never contains:</strong> amounts, balances, merchants or account numbers.</p>
+  <p>Backup-contact texts use one fixed template with no free text.</p>
+  <p> <span class="todo">[TO CONFIRM: final template wording]</span></p>
+</div>
+<p>Texts about a shared cost contain only your own items and your share of it. They never include the Lens user’s balances with other people or anything else from their records.</p>
+
+<h2>Sample messages</h2>
+<p>All names, places, amounts and numbers below are invented.</p>
+
+<h3>Account holder (once texts to account holders are offered)</h3>
+<p class="meta">Not sent today. These show what account holders will receive after they turn texts on.</p>
+<div class="thread">
+  <span class="label">Confirmation after turning on texts</span>
+  <div class="msg">Lens alerts: reply YES to get texts from Lens about your purchases, budgets and accounts. Frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out. Terms: lens.underground.software/terms</div>
+  <div class="msg reply">YES</div>
+  <div class="msg">Lens alerts: you’re signed up. Frequency varies with your activity and settings. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</div>
+</div>
+<div class="thread">
+  <span class="label">A question about a purchase, and a reply</span>
+  <div class="msg">Lens alerts: $42.17 at Maple Lane Hardware on Card ··1234.
+1 Example Co · Supplies  2 Personal · Home repairs  3 Split it
+Or send the receipt.</div>
+  <div class="msg reply">2</div>
+  <div class="msg">Lens alerts: filed as Personal · Home repairs. $118 of $300 this month, 39% used. Reply undo to change.</div>
+</div>
+<div class="thread">
+  <span class="label">An account that stopped updating</span>
+  <div class="msg">Lens alerts: Household checking has had no new information for 28 hours. Likely cause: needs sign-in. Open Lens to reconnect.</div>
+</div>
+
+<h3>Backup contact</h3>
+<p class="meta">Sam shares this line with the backup contact, outside Lens: “Text JOIN SAM-7K2Q to +1 (XXX) XXX-XXXX to get Lens alerts if Sam’s accounts stop updating: up to 1 alert a day plus a monthly test. Msg &amp; data rates may apply. Reply HELP for help, STOP to cancel. Terms and privacy: lens.underground.software”.</p>
+<div class="thread">
+  <span class="label">Joining by keyword, and confirmation</span>
+  <div class="msg reply">JOIN SAM-7K2Q</div>
+  <div class="msg">Lens alerts: you’re now a backup contact for Sam. If one of Sam’s accounts stops updating, Lens will text you: up to 1 alert a day plus a monthly test. No amounts or account details are ever sent. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</div>
+</div>
+<div class="thread">
+  <span class="label">Alert</span>
+  <div class="msg">Lens alerts for Sam: the account “Household checking” has had no new information for 52 hours. Likely cause: bank outage. Sam asks: please call them. Reply STOP to opt out.</div>
+</div>
+<div class="thread">
+  <span class="label">Monthly test</span>
+  <div class="msg">Lens alerts: monthly test of Sam’s backup contacts. Nothing is wrong. Reply OK so Sam knows this reached you. Reply STOP to opt out.</div>
+</div>
+
+<h3>Person in a shared expense</h3>
+<p class="meta">Dana shares this line with the other person, outside Lens: “Text JOIN DANA-4MX9 to +1 (XXX) XXX-XXXX to get Lens reminders about costs you split with Dana, showing only your share. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to cancel. Terms and privacy: lens.underground.software”.</p>
+<div class="thread">
+  <span class="label">Joining by keyword, and confirmation</span>
+  <div class="msg reply">JOIN DANA-4MX9</div>
+  <div class="msg">Lens alerts: you’ll get reminders from Dana Lee about costs you split with Dana. Reminders show only your own share. Frequency varies, and reminders stop once you’ve paid. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</div>
+</div>
+<div class="thread">
+  <span class="label">Reminder</span>
+  <div class="msg">Lens alerts, from Dana Lee: your share of dinner at Pine Street Bistro on Mar 3 is $18.40 (pasta, half the appetizer, tax and tip). Pay Dana however you usually do. Reply STOP to opt out.</div>
+</div>
+
+<h3>Help and stop</h3>
+<div class="thread">
+  <span class="label">HELP</span>
+  <div class="msg reply">HELP</div>
+  <div class="msg">Lens alerts from Underground Software LLC. Help: lens.underground.software/sms or lens@underground.software. Msg &amp; data rates may apply. Reply STOP to opt out.</div>
+</div>
+<div class="thread">
+  <span class="label">STOP</span>
+  <div class="msg reply">STOP</div>
+  <div class="msg">Lens alerts: you’re unsubscribed and will get no more texts from this number. Reply START to opt back in.</div>
+</div>
+<p class="meta">On toll-free numbers the STOP confirmation may be the carrier’s standard text rather than Lens’s wording. <span class="todo">[TO CONFIRM: the exact STOP confirmation text that recipients will see]</span></p>
+
+<h2>More</h2>
+<p>See the <a href="terms.html">Lens alerts SMS terms</a> and the <a href="privacy.html">Lens alerts privacy policy</a>. Your mobile number and your agreement to receive texts are never sold or shared with third parties or affiliates for marketing.</p>
+
+<footer>
+  <p>Lens alerts is operated by Underground Software LLC, a Massachusetts limited liability company. Mailing address: c/o Registered Agents Inc, 82 Wendell Ave Ste 100, Pittsfield, MA 01201 <span class="todo">[TO CONFIRM: the ZIP (the 2024 Certificate of Organization prints 02451, which is Waltham’s) and that the registered agent accepts business mail at this address]</span>. Contact: lens@underground.software (help, support and privacy).</p>
+  <p>Draft of 2026-12-17. Not reviewed by counsel.</p>
+</footer>
+</body>
+</html>

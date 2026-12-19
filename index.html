@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<!-- Static page: own files only. No analytics, trackers, third-party fonts or forms. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f9fafc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1116" media="(prefers-color-scheme: dark)">
+<meta name="description" content="Lens, by Underground Software LLC.">
+<title>Lens</title>
+<link rel="stylesheet" href="home.css">
+<script src="hero.js" defer></script>
+<!-- Planned public path: https://lens.underground.software/
+     Links to the sibling pages are relative (sms.html, terms.html, privacy.html),
+     like theirs, so the drafts work from disk; GitHub Pages also serves /sms,
+     /terms and /privacy for them. Draft: not reviewed by counsel. -->
+</head>
+<body>
+<main>
+  <figure class="hero-art" id="hero-art" aria-hidden="true">
+    <!-- Static fallback: shown with WebGL off, before the canvas is ready, and if a shader fails. -->
+    <svg viewBox="0 0 600 516" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <linearGradient id="beam-in" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" class="stop-white" stop-opacity="0"/>
+          <stop offset="1" class="stop-white" stop-opacity="0.9"/>
+        </linearGradient>
+        <linearGradient id="beam-fin" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" class="stop-fin" stop-opacity="0.95"/>
+          <stop offset="1" class="stop-fin" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="beam-man" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" class="stop-man" stop-opacity="0.95"/>
+          <stop offset="1" class="stop-man" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="beam-cash" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" class="stop-cash" stop-opacity="0.95"/>
+          <stop offset="1" class="stop-cash" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" class="stop-glass-a"/>
+          <stop offset="1" class="stop-glass-b"/>
+        </linearGradient>
+        <filter id="soft" x="-20%" y="-50%" width="140%" height="200%">
+          <feGaussianBlur stdDeviation="5"/>
+        </filter>
+      </defs>
+      <g filter="url(#soft)">
+        <polygon points="0,252 300,254 300,262 0,264" fill="url(#beam-in)"/>
+        <polygon points="300,252 600,170 600,206 300,262" fill="url(#beam-fin)"/>
+        <polygon points="300,252 600,238 600,278 300,264" fill="url(#beam-man)"/>
+        <polygon points="300,254 600,310 600,346 300,264" fill="url(#beam-cash)"/>
+      </g>
+      <ellipse cx="300" cy="258" rx="62" ry="150" fill="url(#glass)"/>
+      <ellipse cx="300" cy="258" rx="62" ry="150" fill="none" class="lens-rim" stroke-width="1.5"/>
+      <ellipse cx="286" cy="200" rx="14" ry="58" class="lens-glint"/>
+    </svg>
+    <canvas id="hero-canvas"></canvas>
+  </figure>
+  <h1>Lens</h1>
+</main>
+
+<footer>
+  <nav aria-label="Lens pages">
+    <a href="sms.html">Text messaging program</a>
+    <a href="terms.html">Terms</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+  <p>Underground Software LLC</p>
+</footer>
+</body>
+</html>

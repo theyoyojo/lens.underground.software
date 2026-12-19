@@ -1,0 +1,162 @@
+/* Lens public SMS pages. Static, no external fonts, no scripts. */
+/* Palette in OKLCH; borders are alpha colours so they blend into any surface. */
+
+:root {
+  color-scheme: light dark;
+
+  --bg: oklch(98.5% 0.004 250);
+  --surface: oklch(100% 0 0);
+  --surface-raised: oklch(96.5% 0.006 250);
+  --text: oklch(22% 0.015 250);
+  --text-muted: oklch(45% 0.015 250);
+  --accent: oklch(50% 0.13 250);
+  --border: rgb(0 0 0 / 0.12);
+
+  --draft-bg: oklch(93% 0.07 85);
+  --draft-text: oklch(32% 0.08 70);
+  --draft-border: rgb(0 0 0 / 0.14);
+
+  --todo-bg: oklch(93% 0.05 25);
+  --todo-text: oklch(38% 0.12 25);
+
+  --bubble: oklch(94% 0.02 250);
+  --bubble-reply: oklch(50% 0.13 250);
+  --bubble-reply-text: oklch(98% 0.01 250);
+
+  --radius-card: 14px;
+  --pad-card: 6px;
+  --radius-inner: max(0px, calc(var(--radius-card) - var(--pad-card)));
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    /* Depth by lighter surfaces for raised layers, not shadows. */
+    --bg: oklch(18% 0.01 250);
+    --surface: oklch(22% 0.012 250);
+    --surface-raised: oklch(27% 0.014 250);
+    --text: oklch(93% 0.008 250);
+    --text-muted: oklch(72% 0.012 250);
+    --accent: oklch(76% 0.11 250);
+    --border: rgb(255 255 255 / 0.12);
+
+    --draft-bg: oklch(34% 0.06 75);
+    --draft-text: oklch(92% 0.06 85);
+    --draft-border: rgb(255 255 255 / 0.16);
+
+    --todo-bg: oklch(33% 0.07 25);
+    --todo-text: oklch(88% 0.06 25);
+
+    --bubble: oklch(30% 0.02 250);
+    --bubble-reply: oklch(55% 0.12 250);
+    --bubble-reply-text: oklch(98% 0.01 250);
+  }
+}
+
+* { box-sizing: border-box; }
+
+html {
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 46rem;
+  padding: 1.5rem 1.25rem 4rem;
+  min-height: 100dvh;
+}
+
+a { color: var(--accent); }
+
+h1 { font-size: 1.75rem; line-height: 1.25; margin: 1.5rem 0 0.25rem; }
+h2 { font-size: 1.2rem; margin: 2.25rem 0 0.5rem; padding-top: 1rem; border-top: 1px solid var(--border); }
+h3 { font-size: 1rem; margin: 1.5rem 0 0.25rem; }
+
+.subtitle, .meta { color: var(--text-muted); margin: 0; }
+
+.draft-banner {
+  background: var(--draft-bg);
+  color: var(--draft-text);
+  border: 1px solid var(--draft-border);
+  border-radius: var(--radius-card);
+  padding: 0.75rem 1rem;
+  font-weight: 600;
+}
+.draft-banner p { margin: 0; font-weight: 400; }
+.draft-banner strong { display: block; font-size: 1.05rem; }
+
+nav.pages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+}
+
+.todo {
+  background: var(--todo-bg);
+  color: var(--todo-text);
+  border-radius: 4px;
+  padding: 0 0.3em;
+  font-size: 0.92em;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: 1rem 1.1rem;
+  margin: 1rem 0;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+th, td {
+  text-align: left;
+  vertical-align: top;
+  padding: 0.5rem 0.6rem;
+  border-bottom: 1px solid var(--border);
+}
+th { background: var(--surface-raised); }
+
+/* Sample text threads. Outer card radius 14 and padding 6 → inner radius 8. */
+.thread {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-card);
+  padding: var(--pad-card);
+  margin: 0.75rem 0 1.25rem;
+}
+.thread .label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  padding: 0.25rem 0.5rem 0.4rem;
+}
+.msg {
+  background: var(--bubble);
+  border-radius: var(--radius-inner);
+  padding: 0.55rem 0.75rem;
+  margin: 0 0 var(--pad-card);
+  max-width: 34rem;
+  white-space: pre-line;
+}
+.msg:last-child { margin-bottom: 0; }
+.msg.reply {
+  background: var(--bubble-reply);
+  color: var(--bubble-reply-text);
+  margin-left: auto;
+  width: fit-content;
+}
+
+footer {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}

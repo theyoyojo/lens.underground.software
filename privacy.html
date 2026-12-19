@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lens alerts: privacy policy for text messaging (DRAFT)</title>
+<link rel="stylesheet" href="style.css">
+<!-- Planned public path: https://lens.underground.software/privacy -->
+</head>
+<body>
+
+<div class="draft-banner" role="note">
+  <strong>DRAFT — not yet reviewed by counsel</strong>
+  <p>This page is a draft for review. It is not published and does not describe a live service. Bracketed items marked “TO CONFIRM” are open.</p>
+</div>
+
+<nav class="pages" aria-label="Lens texting pages">
+  <a href="sms.html">Text messaging program</a>
+  <a href="terms.html">SMS terms</a>
+  <a href="privacy.html" aria-current="page">Privacy policy</a>
+</nav>
+
+<h1>Privacy policy for Lens alerts</h1>
+<p class="subtitle">How Underground Software LLC handles information used to send and receive Lens alerts text messages.</p>
+<p class="meta">Effective date: <span class="todo">[TO CONFIRM]</span> · Draft of 2026-12-17</p>
+
+<p>This policy covers the Lens alerts text-message program described on the <a href="sms.html">program page</a>. It applies to everyone who receives Lens alerts: Lens account holders, backup contacts and people in a shared expense. <span class="todo">[TO CONFIRM: a general privacy notice for Lens account holders covering the rest of the product is planned separately (DECISIONS, decided item 2) and is not this page]</span></p>
+
+<h2>The short version</h2>
+<div class="card">
+  <p><strong>Your mobile number and your agreement to receive texts are not sold, rented or shared with third parties or affiliates for marketing or any other purpose.</strong> Text-messaging opt-in data and consent are never shared with third parties. We use them only to run Lens alerts, and the only person who sees them is the Lens user who asked you to sign up, who sees whether you are signed up or have opted out and nothing else. The service providers named below handle them only to deliver that service for us.</p>
+</div>
+
+<h2>What we collect to run texting</h2>
+<ul>
+  <li><strong>Mobile number and name.</strong> Once texts to account holders are offered, an account holder will enter their own number. A backup contact or a person in a shared expense joins by texting a keyword to the Lens alerts number, so Lens receives their number from that text; the account holder may also enter the first name they know that person by.</li>
+  <li><strong>Consent records.</strong> Whether you agreed, opted out or opted back in; the date and time; and how (for example, the join keyword you texted, or the text you replied YES or STOP to).</li>
+  <li><strong>Messages.</strong> The content of every text Lens sends and every reply it receives, with delivery status from our texting provider.</li>
+  <li><strong>For account holders only, once texts to them are offered:</strong> the texts themselves contain information from your own records, such as a purchase amount and merchant, a budget figure, or an account nickname. Card and account numbers appear only as their last four digits.</li>
+</ul>
+<p>Backup-contact alerts carry only the account holder’s first name, the account nickname, what is late, how long, the likely cause and one requested action the account holder chose from a fixed list. They never contain amounts, balances, merchants or account numbers. Shared-expense texts contain only the recipient’s own items and share.</p>
+
+<h2>How we use it</h2>
+<ul>
+  <li>To send the texts you agreed to, and to read and act on your replies (for example, “2”, “undo”, “OK”, “HELP” or “STOP”).</li>
+  <li>To keep a record of consent and opt-outs, so we never text someone who has not agreed or who has opted out.</li>
+  <li>To show the Lens user who asked you whether you are signed up or have opted out. We do not show them your other replies. <span class="todo">[TO CONFIRM: what, if anything, of a backup contact’s or shared-cost person’s replies the Lens user sees, beyond the monthly-test acknowledgement and an opt-out]</span></li>
+</ul>
+<p>We do not use this information for advertising. <span class="todo">[TO CONFIRM: whether to also state that it is never combined with information from other sources to profile anyone; the docs do not say]</span></p>
+
+<h2>Service providers</h2>
+<p>These providers process information for us, only to operate Lens alerts:</p>
+<table>
+  <thead><tr><th scope="col">Provider</th><th scope="col">What it does</th><th scope="col">What it receives</th></tr></thead>
+  <tbody>
+    <tr>
+      <td>Twilio Inc.</td>
+      <td>Sends and receives the text messages.</td>
+      <td>Phone numbers, message content and delivery status.</td>
+    </tr>
+    <tr>
+      <td>OpenAI</td>
+      <td>Helps interpret an account holder’s free-text replies (for example, “that was for the delivery van”). The result is shown back as a suggestion before anything changes.</td>
+      <td>The reply text after names, phone numbers, email addresses and other identifiers have been replaced with placeholders. Phone numbers are never sent. <span class="todo">[TO CONFIRM: that replies from backup contacts and shared-cost people are handled by fixed keywords only and never sent to OpenAI]</span></td>
+    </tr>
+    <tr>
+      <td>Pushover</td>
+      <td>Delivers backup-contact alerts as app notifications, only for backup contacts who choose Pushover instead of, or as well as, text messages. Lens account holders may also use Pushover for their own urgent alerts; that is their own choice in the app and does not involve anyone else’s phone number.</td>
+      <td>The backup contact’s Pushover user key and the alert content described above. It does not receive phone numbers.</td>
+    </tr>
+    <tr>
+      <td><span class="todo">[TO CONFIRM: hosting provider]</span></td>
+      <td>Runs the dedicated server where Lens stores this information, and its encrypted backups.</td>
+      <td>The stored data and its encrypted backups. <span class="todo">[TO CONFIRM: which stored data, beyond contact details and credentials, is encrypted at rest]</span></td>
+    </tr>
+  </tbody>
+</table>
+<p><span class="todo">[TO CONFIRM with counsel: whether to state that information may be disclosed when the law requires it, and in what words]</span></p>
+
+<h2>How it is protected</h2>
+<ul>
+  <li>Contact details of backup contacts and people in a shared expense are stored encrypted, in the Lens user’s own account. They are never shared with other Lens users.</li>
+  <li>Texting credentials are kept encrypted on the Lens server and are never written to logs.</li>
+  <li>Before any text reaches an AI service, names, contact details and identifiers are replaced with placeholders.</li>
+</ul>
+
+<h2>How long we keep it</h2>
+<ul>
+  <li><strong>Consent and opt-out records:</strong> at least for as long as you are signed up, and after an opt-out for as long as needed to make sure you are not texted again. <span class="todo">[TO CONFIRM: retention periods]</span></li>
+  <li><strong>Message logs:</strong> <span class="todo">[TO CONFIRM: retention period]</span></li>
+  <li><strong>Twilio’s own copies:</strong> kept under Twilio’s terms. <span class="todo">[TO CONFIRM: Twilio’s message-retention settings for this account]</span></li>
+</ul>
+
+<h2>Your choices and deletion</h2>
+<ul>
+  <li>Reply <strong>STOP</strong> to any Lens alert to stop all texts. Reply <strong>HELP</strong> for help.</li>
+  <li>To ask what we hold about you, or to have it deleted, email <strong>lens@underground.software</strong>. Tell us the mobile number concerned. <span class="todo">[TO CONFIRM: how requests are verified, the response time, and whether account holders can also delete in the app]</span></li>
+  <li>If you ask for deletion after opting out, we keep only your number and the date you opted out, so that you are never texted again. <span class="todo">[TO CONFIRM]</span></li>
+</ul>
+
+<h2>Changes to this policy</h2>
+<p><span class="todo">[TO CONFIRM: how changes are announced and dated]</span></p>
+
+<h2>Contact</h2>
+<p>Underground Software LLC, a Massachusetts limited liability company<br>
+Mailing address: c/o Registered Agents Inc, 82 Wendell Ave Ste 100, Pittsfield, MA 01201 <span class="todo">[TO CONFIRM: the ZIP (the 2024 Certificate of Organization prints 02451, which is Waltham’s) and that the registered agent accepts business mail at this address]</span><br>
+Email: lens@underground.software (help, support and privacy)</p>
+
+<footer>
+  <p>See also: <a href="sms.html">Lens alerts program</a> · <a href="terms.html">SMS terms</a></p>
+  <p>Draft of 2026-12-17. Not reviewed by counsel.</p>
+</footer>
+</body>
+</html>
